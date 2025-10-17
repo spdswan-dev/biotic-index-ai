@@ -1,3 +1,12 @@
+# AI for River Health: The Biotic Index Project
+
+## Summary
+Building AI course project
+
+An AI tool that helps anglers and river trusts assess water quality using phone images of aquatic invertebrates.  
+It applies image recognition to classify indicator species and calculate a biotic index score, supporting citizen-science monitoring.
+
+
 # biotic-index-ai
 AI-based tool for anglers and conservationists to assess river health using invertebrate image recognition.
 AI for River Health: The Biotic Index Project
@@ -14,4 +23,4 @@ Several challenges remain: collecting sufficient high-quality training data, ens
 What Next
 The next stage could involve a collaboration between local angling clubs, river trusts, and university research groups to train and test a prototype. Funding could be sought from environmental innovation grants or community science initiatives. The project could later expand to include broader biodiversity monitoring applications or international partnerships.
 Acknowledgments
-Inspired by the pioneering work of Severn Trent Water ecologists in the 1960s who developed the Biotic Index, and by ongoing efforts of organisations such as Riverfly and the Forth Rivers Trust. Developed as part of the University of Helsinki’s 'Building AI' course to demonstrate applied community-based artificial intelligence for environmental good.
+Inspired by the pioneering work of Severn Trent Water ecologists (notably John Woodiwiss)in the 1960s who developed the Biotic Index, and by ongoing efforts of organisations such as Riverfly and the Forth Rivers Trust. Developed as part of the University of Helsinki’s 'Building AI' course to demonstrate applied community-based artificial intelligence for environmental good.
